@@ -1,0 +1,4 @@
+node_modules/
+coverage/
+*.tar.gz
+.env

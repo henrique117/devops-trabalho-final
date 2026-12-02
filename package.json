@@ -1,0 +1,35 @@
+{
+  "name": "tarefas-api",
+  "version": "1.0.0",
+  "description": "Microsserviço de gerenciamento de tarefas - Trabalho Final de DevOps (UFLA)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "jest --coverage"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Henrique Assis Moreira",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageThreshold": {
+      "global": {
+        "lines": 80
+      }
+    },
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js"
+    ]
+  }
+}
