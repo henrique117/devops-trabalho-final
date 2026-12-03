@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: tarefas-api-config
+  namespace: tarefas
+data:
+  APP_ENV: "kubernetes"
+  PORT: "3000"

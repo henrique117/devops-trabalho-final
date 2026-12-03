@@ -1,0 +1,15 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - deployment.yaml
+  - service.yaml
+
+# Ponto único para trocar a imagem: o pipeline substitui newName/newTag
+# pela imagem que acabou de ser construída (tag = SHA do commit).
+images:
+  - name: tarefas-api
+    newName: ghcr.io/henrique117/devops-trabalho-final
+    newTag: latest

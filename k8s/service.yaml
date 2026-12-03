@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tarefas-api
+  namespace: tarefas
+  labels:
+    app: tarefas-api
+spec:
+  type: ClusterIP
+  selector:
+    app: tarefas-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
