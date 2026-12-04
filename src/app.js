@@ -34,10 +34,6 @@ function createApp(store = new TaskStore()) {
       versao: process.env.APP_VERSION || 'dev',
       ambiente: process.env.APP_ENV || 'local',
       host: os.hostname(),
-<<<<<<< HEAD
-=======
-      mensagem: 'Trabalho final de DevOps'
->>>>>>> 904b206 (feat: adiciona mensagem no /info)
     });
   });
 
